@@ -2,7 +2,7 @@
 
 Canonical site: https://doctormi.net/
 Last updated: 2026-10-31
-Publisher: ArnoHealth S.L. (Barcelona), parent company onmedic (https://onmedic.com/). Founder: Albert Arnó (https://albertarno.net/about/).
+Publisher: [onmedic](https://onmedic.com/) (Barcelona). Founder: Albert Arnó (https://albertarno.net/about/).
 
 DoctorMi brings doctors and patients closer between visits through a private channel for brief, non-urgent questions. Doctors choose whom to invite, what the service includes, and when they respond.
 
